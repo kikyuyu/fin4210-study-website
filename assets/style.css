@@ -395,3 +395,8 @@ mark.hlm.mk-flash { outline: 2px solid var(--blue); outline-offset: 1px; animati
 }
 .mkp-ops button:hover { border-color: var(--blue); color: var(--blue); }
 .mkp-ops button[data-del]:hover { border-color: var(--red); color: var(--red); }
+
+/* ---------------- MathJax 间距修复（防止斜体公式与文字黏连） ---------------- */
+mjx-container { padding: 0 .18em; }
+mjx-container[display="true"] { padding: 0; margin: .8em 0; }
+.formula mjx-container[display="true"] { margin: .3em 0; }

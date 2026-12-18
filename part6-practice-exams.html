@@ -29,7 +29,7 @@
 
 <div class="box key">
   <div class="box-title">复习策略 · How to use this page</div>
-  <p>先独立做题，再看解答；重点核对「思路入口」与「易错点」。真题中重复出现的题型必须满分：① CML/SML 与 CAPM 计算；② MM II 资本结构调整后的权益成本；③ 含税 WACC 与估值；④ 风险转移 / 债务悬置 / 逆向选择的定性判断。判断题注意题目措辞的绝对化表述，官方答案常因「以偏概全」而判 False。</p>
+  <p>先独立做题，再看解答；重点核对「思路入口」与「易错点」。真题中重复出现的题型必须满分：① CML/SML 与 CAPM 计算；② MM II 资本结构调整（<span class="term">recapitalization</span>）后的权益成本；③ 含税 WACC 与估值；④ <span class="term">risk shifting</span> / <span class="term">debt overhang</span> / <span class="term">adverse selection</span> 的定性判断。判断题注意题目措辞的绝对化表述，官方答案常因「以偏概全」而判 False。</p>
 </div>
 
 <h2 class="sec">A · Problem Set 1 <span class="en-sub">5 Questions, Fully Worked</span></h2>
@@ -38,17 +38,17 @@
   <div class="ex-head"><span class="ex-no">PS1 · Q1</span><span class="ex-title">CAPM、CML 与 SML</span><span class="ex-tag">L2–L4</span></div>
   <div class="ex-body">
     <p class="q-en">Stock A: \(\sigma_A=28\%\), \(\rho_{A,M}=0.6\). Stock B: \(\sigma_B=21\%\), \(\rho_{B,M}=0.8\). Market: \(E(r_M)=12\%\), \(\sigma_M=14\%\), \(r_f=5\%\). (a) Find \(\beta\) and required return of each stock. (b) Locate both stocks relative to the CML. (c) Locate them on the SML. (d) Construct an efficient portfolio C with \(E(r_C)=13.4\%\) and find its \(\sigma_C\).</p>
-    <p class="q-zh">利用协方差与市场的关系求 β；说明 A、B 在 CML 之下但在 SML 之上（恰好在 SML 上）；构造与 A、B 同期望收益的有效组合。</p>
+    <p class="q-zh">利用协方差与市场的关系求 β；说明 A、B 在 CML 之下但在 SML 之上（恰好在 SML 上）；构造与 A、B 同期望收益的 <span class="term">efficient portfolio</span>。</p>
     <details class="ans"><summary>查看解答 / Answer</summary>
       <div class="ans-body">
         <ol class="steps">
-          <li><b>(a) β 与要求收益率。</b> 由 \(\beta_i=\dfrac{\mathrm{Cov}(r_i,r_M)}{\sigma_M^2}=\rho_{i,M}\dfrac{\sigma_i}{\sigma_M}\)：
+          <li><b>(a) β 与 <span class="term">required return</span>。</b> 由 \(\beta_i=\dfrac{\mathrm{Cov}(r_i,r_M)}{\sigma_M^2}=\rho_{i,M}\dfrac{\sigma_i}{\sigma_M}\)：
             \[\beta_A=0.6\times\frac{28\%}{14\%}=1.2,\qquad \beta_B=0.8\times\frac{21\%}{14\%}=1.2\]
             SML：\(E(r_i)=r_f+\beta_i\,[E(r_M)-r_f]=5\%+1.2\times(12\%-5\%)=13.4\%\)。两股票要求收益率均为 <b>13.4%</b>。</li>
-          <li><b>(b) CML 位置。</b> CML 过 \((0,5\%)\) 与市场组合 \(M(14\%,12\%)\)，斜率即 Sharpe 比率：
+          <li><b>(b) CML 位置。</b> CML 过 \((0,5\%)\) 与 <span class="term">market portfolio</span> \(M(14\%,12\%)\)，斜率即 Sharpe 比率：
             \[\text{Sharpe}=\frac{12\%-5\%}{14\%}=0.5\]
-            单个资产 A、B 不是有效组合（含可分散的非系统风险），其总风险 \(\sigma_A=28\%\)、\(\sigma_B=21\%\) 对应的 CML 收益为 \(5\%+0.5\times 28\%=19\%\)、\(5\%+0.5\times21\%=15.5\%\)，远高于各自 13.4% → <b>A、B 都位于 CML 下方</b>。</li>
-          <li><b>(c) SML 位置。</b> SML 过 \((0,5\%)\) 与 \((1,12\%)\)。A、B 的 \(\beta=1.2\)，要求收益 13.4%，恰在 <b>SML 上</b>：市场只对系统风险 β 定价，A、B 的系统风险与市场组合中相应部分完全相同。</li>
+            单个资产 A、B 不是有效组合（含可分散的 <span class="term">unsystematic risk</span>），其总风险 \(\sigma_A=28\%\)、\(\sigma_B=21\%\) 对应的 CML 收益为 \(5\%+0.5\times 28\%=19\%\)、\(5\%+0.5\times21\%=15.5\%\)，远高于各自 13.4% → <b>A、B 都位于 CML 下方</b>。</li>
+          <li><b>(c) SML 位置。</b> SML 过 \((0,5\%)\) 与 \((1,12\%)\)。A、B 的 \(\beta=1.2\)，要求收益 13.4%，恰在 <b>SML 上</b>：市场只对 <span class="term">systematic risk</span> β 定价，A、B 的系统风险与市场组合中相应部分完全相同。</li>
           <li><b>(d) 有效组合 C。</b> CML 上权重 \(w=\dfrac{E(r_C)-r_f}{E(r_M)-r_f}=\dfrac{13.4\%-5\%}{12\%-5\%}=1.2\)。即以 \(r_f\) 借入 20% 自有资金，把 120% 投入 M：
             \[\sigma_C=w\times\sigma_M=1.2\times14\%=\mathbf{16.8\%}\]</li>
         </ol>
@@ -60,10 +60,10 @@
 </div>
 
 <div class="ex">
-  <div class="ex-head"><span class="ex-no">PS1 · Q2</span><span class="ex-title">零息债券复制与套利</span><span class="ex-tag">L5</span></div>
+  <div class="ex-head"><span class="ex-no">PS1 · Q2</span><span class="ex-title">零息债券 Zero-Coupon Bond 复制与套利 Arbitrage</span><span class="ex-tag">L5</span></div>
   <div class="ex-body">
     <p class="q-en">A 1-year ZCB paying 100 sells for 96.15; a 2-year ZCB paying 100 sells for 90.70. Price securities paying: (a) 100 at year 1 <i>and</i> 100 at year 2; (b) 300 at year 1 + 200 at year 2; (c) 200 at year 1 + 300 at year 2, which actually trades at 460 — design an arbitrage; (d) a 1-year ZCB to be issued at the end of year 1 (pays 100 at end of year 2).</p>
-    <p class="q-zh">用两支零息债复制任意确定现金流（一价定律），识别错误定价并构造无风险套利；计算远期利率与远期债券价格。</p>
+    <p class="q-zh">用两支零息债复制任意确定现金流（<span class="term">law of one price</span>），识别 <span class="term">mispricing</span> 并构造无风险套利；计算 <span class="term">forward rates</span> 与远期债券价格。</p>
     <details class="ans"><summary>查看解答 / Answer</summary>
       <div class="ans-body">
         <ol class="steps">
@@ -71,7 +71,7 @@
           <li><b>(b)</b> 复制组合：3 支 ZCB1 + 2 支 ZCB2：
             \[3\times96.15+2\times90.70=288.45+181.40=\mathbf{469.85}\]</li>
           <li><b>(c)</b> 公平价格 \(=2\times96.15+3\times90.70=192.30+272.10=\mathbf{464.40}\)。市价 460 &lt; 464.40 → <b>该证券被低估</b>。套利：买入 1 份该证券（付 460），卖空 2 支 ZCB1 + 3 支 ZCB2（收 464.40），期初净收 \(464.40-460=\mathbf{4.40}\)；到期现金流完全对冲（每支 100 都可由手中证券偿付），无风险利润 <b>4.40</b>。</li>
-          <li><b>(d) 远期债券。</b> 即期收益率：\(y_1=\frac{100}{96.15}-1=4.00\%\)；\(y_2=\left(\frac{100}{90.70}\right)^{1/2}-1=5.00\%\)。隐含远期利率：
+          <li><b>(d) 远期债券。</b> 即期收益率（<span class="term">spot yields</span>）：\(y_1=\frac{100}{96.15}-1=4.00\%\)；\(y_2=\left(\frac{100}{90.70}\right)^{1/2}-1=5.00\%\)。隐含远期利率：
             \[f_{1,2}=\frac{(1+y_2)^2}{1+y_1}-1=\frac{1.10254}{1.04004}-1\approx 6.01\%\]
             远期零息债今日价格 \(=\dfrac{90.70}{0.9615}=\dfrac{100}{1.0601}=\mathbf{94.33}\)。直觉：先花 90.70 买到第 2 年末的 100，但它要在第 2 年才能兑现；折回第 1 年末，相当于一份 1 年期零息债，收益率为远期利率 6.01%。</li>
         </ol>
@@ -83,20 +83,20 @@
 </div>
 
 <div class="ex">
-  <div class="ex-head"><span class="ex-no">PS1 · Q3</span><span class="ex-title">WACC 与杠杆估值</span><span class="ex-tag">L6–L7</span></div>
+  <div class="ex-head"><span class="ex-no">PS1 · Q3</span><span class="ex-title">WACC 与杠杆估值 Leveraged Valuation</span><span class="ex-tag">L6–L7</span></div>
   <div class="ex-body">
     <p class="q-en">FCF next year is $8M, growing at 3% forever. \(r_E=13\%\), \(r_D=7\%\), \(\tau=35\%\), D/E = 0.5. Find (a) pre-tax WACC, (b) \(V_U\), (c) after-tax WACC, (d) \(V_L\), (e) PV(interest tax shields).</p>
-    <p class="q-zh">给定目标资本结构 D/E = 0.5 → D/V = 1/3，E/V = 2/3。分别用税前 WACC（无税世界）与税后 WACC（有税世界）做永续增长估值。</p>
+    <p class="q-zh">给定 <span class="term">target capital structure</span> D/E = 0.5 → D/V = 1/3，E/V = 2/3。分别用税前 WACC（无税世界）与税后 WACC（有税世界）做永续增长估值。</p>
     <details class="ans"><summary>查看解答 / Answer</summary>
       <div class="ans-body">
         <ol class="steps">
-          <li><b>(a) 税前 WACC</b>（税盾不存在时的折现率，也是无杠杆资本成本 \(r_U\)）：
+          <li><b>(a) 税前 WACC</b>（<span class="term">tax shield</span> 不存在时的折现率，也是 <span class="term">unlevered cost of capital</span> \(r_U\)）：
             \[\text{WACC}_{\text{pre}}=\tfrac{2}{3}(13\%)+\tfrac{1}{3}(7\%)=8.67\%+2.33\%=\mathbf{11.0\%}\]</li>
-          <li><b>(b) 无杠杆价值：</b>
+          <li><b>(b) 无杠杆价值（<span class="term">unlevered value</span>）：</b>
             \[V_U=\frac{8}{0.11-0.03}=\frac{8}{0.08}=\mathbf{\$100M}\]</li>
           <li><b>(c) 税后 WACC：</b> 只有债务部分享受税盾：
             \[\text{WACC}=\tfrac{2}{3}(13\%)+\tfrac{1}{3}(7\%)(1-0.35)=8.667\%+1.517\%=\mathbf{10.183\%}\]</li>
-          <li><b>(d) 杠杆价值：</b>
+          <li><b>(d) 杠杆价值（<span class="term">levered value</span>）：</b>
             \[V_L=\frac{8}{0.10183-0.03}=\frac{8}{0.07183}=\mathbf{\$111.37M}\]</li>
           <li><b>(e) 税盾现值：</b> \(PV(\text{ITS})=V_L-V_U=111.37-100=\mathbf{\$11.37M}\)。验证：\(PV(\text{ITS})=\dfrac{\tau\,r_D\,D}{\text{WACC}-g}=\dfrac{0.35\times0.07\times33.33}{0.10183-0.03}=\dfrac{0.8167}{0.07183}\approx 11.37\) ✓（D = V_L/3 ≈ 37.12？注意此处用迭代一致性：V_L = 111.37 → D = 37.12，τ r_D D = 0.35×0.07×37.12 = 0.9095，/0.07183 = 12.66；精确一致解需联立。考试标准做法即 \(V_L=V_U+PV(\text{ITS})\) 差值 11.37M。）</li>
         </ol>
@@ -122,17 +122,17 @@
           <li><b>(c) 股东期望所得</b>（取 \(\max(V-500,0)\)）：
             \[E[E]=0.10\times700+0.15\times100+0.75\times0=70+15+0=\mathbf{\$85M}\]
             校验：\(275+85=360\) ✓。</li>
-          <li><b>(d) 比较与决策。</b> 不交易：V = 400M &lt; 500M，必违约，股东得 <b>0</b>，债权人得 400M。交易后股东得 85M &gt; 0 → <b>股东接受</b>，尽管公司总价值从 400M 降到 360M（损失 40M），债权人从 400M 降到 275M（损失 125M）。股东以债权人的损失为代价获得正的期权价值——典型的 <span class="term">risk shifting</span>（资产替代）。</li>
+          <li><b>(d) 比较与决策。</b> 不交易：V = 400M &lt; 500M，必违约，股东得 <b>0</b>，债权人得 400M。交易后股东得 85M &gt; 0 → <b>股东接受</b>，尽管公司总价值从 400M 降到 360M（损失 40M），债权人从 400M 降到 275M（损失 125M）。股东以债权人的损失为代价获得正的 <span class="term">option</span> 价值——典型的风险转移（资产替代）。</li>
         </ol>
         <p class="ans-zh">答案：(a) 360M；(b) 275M；(c) 85M；(d) 不交易时股东 0；交易后股东 85M &gt; 0，故接受，公司价值降 40M、债权人损失 125M——风险转移使股东获利。</p>
-        <div class="pitfall"><b>易错点：</b>违约状态下债权人不是「全损」，而是拿到剩余资产 200M；股东收益是 V − D 与 0 的较大者（看涨期权结构）。决策者是股东：只要 E[equity] 上升，即使 NPV &lt; 0 也会接受。</div>
+        <div class="pitfall"><b>易错点：</b>违约状态下债权人不是「全损」，而是拿到剩余资产 200M；股东收益是 V − D 与 0 的较大者（<span class="term">call option</span> 结构）。决策者是股东：只要 E[equity] 上升，即使 NPV &lt; 0 也会接受。</div>
       </div>
     </details>
   </div>
 </div>
 
 <div class="ex">
-  <div class="ex-head"><span class="ex-no">PS1 · Q5</span><span class="ex-title">信息不对称与增发时机</span><span class="ex-tag">L9</span></div>
+  <div class="ex-head"><span class="ex-no">PS1 · Q5</span><span class="ex-title">信息不对称 Information Asymmetry 与增发时机 Equity-Issuance Timing</span><span class="ex-tag">L9</span></div>
   <div class="ex-body">
     <p class="q-en">EGI is all-equity with 20M shares at $16. Good news will raise value to $20/share once announced. The firm needs to raise $100M. (a) Issue new equity BEFORE the news at $16; find shares issued and post-news price. (b) Issue AFTER the news at $20. (c) Compare old shareholders' wealth across the two timings.</p>
     <p class="q-zh">管理层知道利好但市场不知道（信息不对称）。比较好消息宣布前低价增发 vs 宣布后按公允价增发对老股东的影响。</p>
@@ -145,10 +145,10 @@
           <li><b>(b) 后增发。</b> 新股数 \(=100/20=5\)M；总股本 25M：
             \[P=\frac{500}{25}=\$20\]
             价格不受稀释影响（按公允价发行，财富只在老/新股东间按出资比例分配，无人受损）。</li>
-          <li><b>(c) 比较。</b> 老股东每股损失 \(20-19.05=\$0.95\)，合计 \(0.95\times20=\mathbf{\$19.05}\)M。教训：公司有利好时应在消息公布<b>之后</b>发行；有利空时市场会怀疑公司「借增发割韭菜」（<span class="term">lemons</span> 逻辑）——增发公告本身传递「股票可能被高估」的信号，故现实中增发常伴随股价下跌。</li>
+          <li><b>(c) 比较。</b> 老股东每股损失 \(20-19.05=\$0.95\)，合计 \(0.95\times20=\mathbf{\$19.05}\)M。教训：公司有利好时应在消息公布<b>之后</b>发行；有利空时市场会怀疑公司「借增发割韭菜」（<span class="term">lemons</span> 逻辑）——增发公告本身传递「股票可能被高估」的 <span class="term">signalling</span>，故现实中增发常伴随股价下跌。</li>
         </ol>
         <p class="ans-zh">答案：(a) 增发 6.25M 股，公告后价格 19.05 美元；(b) 增发 5M 股，价格维持 20 美元；(c) 先增发使老股东损失约 19.05M 美元（每股 0.95 美元）。</p>
-        <div class="pitfall"><b>易错点：</b>「增发 = 稀释」只在发行价低于内在价值时成立；按公允价值发行时老股东每股价值不变。分子要加上新募集的现金 100M，否则算出的「价格」会错误偏低。</div>
+        <div class="pitfall"><b>易错点：</b>「增发 = <span class="term">dilution</span>」只在发行价低于 <span class="term">intrinsic value</span> 时成立；按公允价值发行时老股东每股价值不变。分子要加上新募集的现金 100M，否则算出的「价格」会错误偏低。</div>
       </div>
     </details>
   </div>
@@ -157,7 +157,7 @@
 <h2 class="sec">B · Midterm Exercise <span class="en-sub">4 Questions</span></h2>
 
 <div class="ex">
-  <div class="ex-head"><span class="ex-no">B · Q1</span><span class="ex-title">资本结构调整与 MM II</span><span class="ex-tag">L7</span></div>
+  <div class="ex-head"><span class="ex-no">B · Q1</span><span class="ex-title">资本结构调整 Recapitalization 与 MM II</span><span class="ex-tag">L7</span></div>
   <div class="ex-body">
     <p class="q-en">11M shares at $10, \(r_E=10\%\), perpetual debt $10M at \(r_D=3\%\). The firm increases debt to $30M (\(r_D\) unchanged). Find the new cost of equity \(r_E\).</p>
     <p class="q-zh">两步：先用当前资本结构反推无杠杆资本成本 \(r_U\)（即税前 WACC），再用 MM II 求新杠杆下的 \(r_E\)。</p>
@@ -166,7 +166,7 @@
         <ol class="steps">
           <li>当前：\(E=11\times10=110\)M，\(V=110+10=120\)M。
             \[r_U=\frac{E}{V}r_E+\frac{D}{V}r_D=\frac{110}{120}(10\%)+\frac{10}{120}(3\%)=9.1667\%+0.25\%=9.4167\%\]</li>
-          <li>完美市场下 \(r_U\) 不变。发新债 20M 回购股票后 \(E=120-30=90\)M，\(D=30\)M，D/E = 1/3：
+          <li>完美市场下 \(r_U\) 不变。发新债 20M 回购股票（<span class="term">share repurchase</span>）后 \(E=120-30=90\)M，\(D=30\)M，D/E = 1/3：
             \[r_E=r_U+\frac{D}{E}(r_U-r_D)=9.4167\%+\frac{30}{90}(9.4167\%-3\%)=9.4167\%+2.1389\%=\mathbf{11.56\%}\]</li>
         </ol>
         <p class="ans-zh">答案：\(r_E \approx 11.56\%\)。</p>
@@ -177,7 +177,7 @@
 </div>
 
 <div class="ex">
-  <div class="ex-head"><span class="ex-no">B · Q2</span><span class="ex-title">β 的卸载与再加载</span><span class="ex-tag">L4</span></div>
+  <div class="ex-head"><span class="ex-no">B · Q2</span><span class="ex-title">β 的卸载 Unlevering 与再加载 Relevering</span><span class="ex-tag">L4</span></div>
   <div class="ex-body">
     <p class="q-en">Firms A and B are identical except for leverage; both have unlevered \(\beta_U=0.8\). A has D/E = 1/2, B has D/E = 1/3. Find each levered \(\beta_L\).</p>
     <details class="ans"><summary>查看解答 / Answer</summary>
@@ -193,7 +193,7 @@
 </div>
 
 <div class="ex">
-  <div class="ex-head"><span class="ex-no">B · Q3</span><span class="ex-title">帝国建造 + 风险转移</span><span class="ex-tag">交叉引用</span></div>
+  <div class="ex-head"><span class="ex-no">B · Q3</span><span class="ex-title">帝国建造 Empire Building + 风险转移 Risk Shifting</span><span class="ex-tag">交叉引用</span></div>
   <div class="ex-body">
     <p class="q-en">Empire building vs. risk shifting: identical to 2024 Midterm Q8 (AAA Industries).</p>
     <p class="q-zh">本题与 2024 期中第 8 题完全相同，解答见下方 C 节 Q8。要点：管理者帝国建造只在<b>不增加破产概率</b>时发生；股东的风险转移意愿比较期望股权价值而非期望总价值。</p>
@@ -201,21 +201,21 @@
 </div>
 
 <div class="ex">
-  <div class="ex-head"><span class="ex-no">B · Q4</span><span class="ex-title">SciTronics：税盾、财务困境与回购</span><span class="ex-tag">L7 · 28 分题同源</span></div>
+  <div class="ex-head"><span class="ex-no">B · Q4</span><span class="ex-title">SciTronics：税盾 Tax Shield、财务困境 Financial Distress 与回购 Repurchase</span><span class="ex-tag">L7 · 28 分题同源</span></div>
   <div class="ex-body">
     <p class="q-en">SciTronics is all-equity with 65M shares at $11. It announces $250M of perpetual debt, proceeds used to repurchase shares. PV(financial distress) = $11M, PV(agency costs) = $5.5M, PV(agency benefits) = $39M, \(\tau=30\%\). (a) Firm value after the announcement. (b) Equity value right after announcement and after the repurchase. (c) Announcement share price and number of shares repurchased. (d) New D/E. (e) Share price after the repurchase.</p>
     <details class="ans"><summary>查看解答 / Answer</summary>
       <div class="ans-body">
         <ol class="steps">
-          <li><b>(a)</b> \(V_U=65\times11=715\)M；\(PV(\text{ITS})=\tau D=0.30\times250=75\)M。权衡模型：
+          <li><b>(a)</b> \(V_U=65\times11=715\)M；\(PV(\text{ITS})=\tau D=0.30\times250=75\)M。<span class="term">Trade-off model</span>（权衡模型）：
             \[V_L=715+75-11-5.5+39=\mathbf{\$812.5M}\]</li>
           <li><b>(b)</b> 公告后、发债前（钱还没借）：全部价值增益归老股东，\(E=812.5\)M。发债并回购后：\(E=812.5-250=\mathbf{\$562.5M}\)（债权持有人得到 250M 债权）。</li>
-          <li><b>(c)</b> 公告价 \(=812.5/65=\mathbf{\$12.50}\)（股价上涨 1.50，涨幅 13.6%）。按公告价回购：\(250/12.5=\mathbf{20}\)M 股，剩余 45M 股。</li>
+          <li><b>(c)</b> 公告价（<span class="term">announcement price</span>）\(=812.5/65=\mathbf{\$12.50}\)（股价上涨 1.50，涨幅 13.6%）。按公告价回购：\(250/12.5=\mathbf{20}\)M 股，剩余 45M 股。</li>
           <li><b>(d)</b> \(D/E=250/562.5=\mathbf{0.444}\)。</li>
           <li><b>(e)</b> 回购后价格 \(=562.5/45=\mathbf{\$12.50}\)，与公告价一致——回购本身不改变每股价值（完美执行假设）。</li>
         </ol>
         <p class="ans-zh">答案：(a) V_L = 812.5M；(b) 公告后 E = 812.5M，回购后 E = 562.5M；(c) P = 12.50 美元，回购 20M 股；(d) D/E ≈ 0.44；(e) 回购后价格仍为 12.50 美元。</p>
-        <div class="pitfall"><b>易错点：</b>公告后股价上涨，<b>必须按新价格 12.50 计算回购股数</b>（若错用 11 会得到 22.7M 股）。税盾按 τ·D 全额计入（永续固定债务），再减困境成本、加减代理成本与收益。</div>
+        <div class="pitfall"><b>易错点：</b>公告后股价上涨，<b>必须按新价格 12.50 计算回购股数</b>（若错用 11 会得到 22.7M 股）。税盾按 τ·D 全额计入（<span class="term">permanent fixed debt</span>，永续固定债务），再减困境成本、加减代理成本与收益。</div>
       </div>
     </details>
   </div>
@@ -224,7 +224,7 @@
 <h2 class="sec">C · 2024 Midterm <span class="en-sub">8 Questions</span></h2>
 
 <div class="ex">
-  <div class="ex-head"><span class="ex-no">2024 · Q1</span><span class="ex-title">股利之谜 判断题</span><span class="ex-tag">4 分 · T/F</span></div>
+  <div class="ex-head"><span class="ex-no">2024 · Q1</span><span class="ex-title">股利之谜 Dividend Puzzle 判断题</span><span class="ex-tag">4 分 · T/F</span></div>
   <div class="ex-body">
     <p class="q-en">(a) Insiders can signal positive prospects via dividends. (b) Low-tax investors with cash needs prefer high-dividend stocks.</p>
     <details class="ans"><summary>查看解答 / Answer</summary>
@@ -236,13 +236,13 @@
 </div>
 
 <div class="ex">
-  <div class="ex-head"><span class="ex-no">2024 · Q2</span><span class="ex-title">债务的代理收益 判断题</span><span class="ex-tag">6 分 · T/F</span></div>
+  <div class="ex-head"><span class="ex-no">2024 · Q2</span><span class="ex-title">债务的代理收益 Agency Benefits of Debt 判断题</span><span class="ex-tag">6 分 · T/F</span></div>
   <div class="ex-body">
     <p class="q-en">(a) A higher chance of distress makes managers work harder. (b) Debt reduces the overinvestment problem. (c) Debt reduces shareholders' incentive for risk shifting.</p>
     <details class="ans"><summary>查看解答 / Answer</summary>
       <div class="ans-body">
-        <p class="ans-zh">官方答案 <b>T / F / F</b>。(a) True —— 破产威胁是纪律机制（discipline），迫使管理层勤勉。(b) <b>False（按官方口径）</b> —— 题目作全称判断：债务只是抑制「自由现金流过多导致的帝国建造式过度投资」，却会诱发股东把风险转嫁给债权人的<b>风险转移型</b>过度投资（偏好高风险负 NPV 项目），故笼统说「债务减少过度投资问题」不成立。(c) <b>False</b> —— 债务<b>增加</b>股东的风险转移动机：股权是剩余索取权，破产后损失由债权人兜底，股东倾向「赢了归我、输了归你」。</p>
-        <div class="pitfall"><b>答题策略：</b>判断题遇到绝对化表述先怀疑。债务同时存在代理<b>收益</b>（减少自由现金流滥用、管理层约束）与代理<b>成本</b>（风险转移、债务悬置），全称命题通常因忽略另一侧而判 False。</div>
+        <p class="ans-zh">官方答案 <b>T / F / F</b>。(a) True —— 破产威胁是纪律机制（discipline），迫使管理层勤勉。(b) <b>False（按官方口径）</b> —— 题目作全称判断：债务只是抑制「<span class="term">free cash flow</span> 过多导致的帝国建造式 <span class="term">overinvestment</span>」，却会诱发股东把风险转嫁给债权人的<b>风险转移型</b>过度投资（偏好高风险负 NPV 项目），故笼统说「债务减少过度投资问题」不成立。(c) <b>False</b> —— 债务<b>增加</b>股东的风险转移动机：股权是剩余索取权，破产后损失由债权人兜底，股东倾向「赢了归我、输了归你」。</p>
+        <div class="pitfall"><b>答题策略：</b>判断题遇到绝对化表述先怀疑。债务同时存在代理<b>收益</b>（减少自由现金流滥用、管理层约束）与代理<b>成本</b>（<span class="term">agency costs</span>；风险转移、债务悬置），全称命题通常因忽略另一侧而判 False。</div>
       </div>
     </details>
   </div>
@@ -266,14 +266,14 @@
     <p class="q-en">(a) The CML tells you the exact optimal portfolio without knowing risk preference. (b) Assets below the CML are never held by anyone. (c) The SML prices idiosyncratic risk.</p>
     <details class="ans"><summary>查看解答 / Answer</summary>
       <div class="ans-body">
-        <p class="ans-zh">官方答案 <b>F / F / F</b>。(a) False —— CML 给出有效前沿，具体落点取决于投资者的无差异曲线（风险厌恶程度）。(b) False —— CML 之下的资产仍被持有：在 CAPM 均衡中，<b>所有</b>风险资产都被包含在市场组合 M 内（按市值加权），只是它们自身不构成有效组合。(c) False —— SML 只对系统风险 β 给予补偿；非系统风险可通过分散化消除，无风险溢价。</p>
+        <p class="ans-zh">官方答案 <b>F / F / F</b>。(a) False —— CML 给出有效前沿，具体落点取决于投资者的无差异曲线（风险厌恶程度）。(b) False —— CML 之下的资产仍被持有：在 CAPM 均衡中，<b>所有</b>风险资产都被包含在市场组合 M 内（按市值加权），只是它们自身不构成有效组合。(c) False —— SML 只对系统风险 β 给予补偿；非系统风险可通过 <span class="term">diversification</span> 消除，无风险溢价。</p>
       </div>
     </details>
   </div>
 </div>
 
 <div class="ex">
-  <div class="ex-head"><span class="ex-no">2024 · Q5</span><span class="ex-title">CAPM 与双股票组合</span><span class="ex-tag">20 分</span></div>
+  <div class="ex-head"><span class="ex-no">2024 · Q5</span><span class="ex-title">CAPM 与双股票组合 Two-Stock Portfolio</span><span class="ex-tag">20 分</span></div>
   <div class="ex-body">
     <p class="q-en">\(\sigma_1=20\%\), \(\sigma_2=30\%\), \(\sigma_M=15\%\), \(\rho_{1M}=0.4\), \(\rho_{2M}=0.7\), \(E(r_M)=15\%\), \(r_f=5\%\). (a) β and required return of each stock. (b) Portfolio P (40% in 1, 60% in 2, \(\rho_{12}=0.5\)): find \(E(r_P)\), \(\sigma_P\). (c) Efficient portfolio E1 with the same expected return as P: find its weights and σ. (d) Efficient portfolio E2 with the same σ as P: find its expected return. Comment.</p>
     <details class="ans"><summary>查看解答 / Answer</summary>
@@ -294,7 +294,7 @@
 </div>
 
 <div class="ex">
-  <div class="ex-head"><span class="ex-no">2024 · Q6</span><span class="ex-title">资本结构调整与 MM II</span><span class="ex-tag">15 分</span></div>
+  <div class="ex-head"><span class="ex-no">2024 · Q6</span><span class="ex-title">资本结构调整 Recapitalization 与 MM II</span><span class="ex-tag">15 分</span></div>
   <div class="ex-body">
     <p class="q-en">Identical to Exercise B-Q1: 11M shares at $10, \(r_E=10\%\), debt $10M at \(r_D=3\%\); increase debt to $30M. Find new \(r_E\).</p>
     <details class="ans"><summary>查看解答 / Answer</summary>
@@ -306,7 +306,7 @@
 </div>
 
 <div class="ex">
-  <div class="ex-head"><span class="ex-no">2024 · Q7</span><span class="ex-title">SciTronics 全题</span><span class="ex-tag">28 分 · 全场最高权重</span></div>
+  <div class="ex-head"><span class="ex-no">2024 · Q7</span><span class="ex-title">SciTronics 全题 Full Question</span><span class="ex-tag">28 分 · 全场最高权重</span></div>
   <div class="ex-body">
     <p class="q-en">Full version of Exercise B-Q4: 65M shares at $11, issue $250M perpetual debt to repurchase; PV(distress)=$11M, PV(agency cost)=$5.5M, PV(agency benefit)=$39M, τ=30%. Find V_L, announcement price, shares repurchased, post-repurchase equity and price, D/E.</p>
     <details class="ans"><summary>查看解答 / Answer</summary>
@@ -325,7 +325,7 @@
 </div>
 
 <div class="ex">
-  <div class="ex-head"><span class="ex-no">2024 · Q8</span><span class="ex-title">AAA Industries：帝国建造与风险转移</span><span class="ex-tag">15 分</span></div>
+  <div class="ex-head"><span class="ex-no">2024 · Q8</span><span class="ex-title">AAA Industries：帝国建造 Empire Building 与风险转移 Risk Shifting</span><span class="ex-tag">15 分</span></div>
   <div class="ex-body">
     <p class="q-en">AAA will be worth $200M / $300M / $400M with equal probability at year-end. (a) Expected value. (b) With $180M debt: managers' empire building destroys $20M of value per state unless it raises bankruptcy probability. Will managers empire-build, and what is E[V]? (c) If instead empire building is ruled out but shareholders can raise risk (probabilities 50% / 5% / 45% over $200M/$300M/$400M), will they? Find expected equity and expected asset value.</p>
     <details class="ans"><summary>查看解答 / Answer</summary>
@@ -344,23 +344,23 @@
 
 <h2 class="sec">D · 2025 Midterm <span class="en-sub">5 MC + 4 Long Questions</span></h2>
 
-<h3 class="sub">Section 1 · 选择题（每题 4 分，共 20 分）</h3>
+<h3 class="sub">Section 1 · 选择题 Multiple Choice（每题 4 分，共 20 分）</h3>
 <div class="tablewrap">
   <table class="tb">
     <tr><th>#</th><th>考点</th><th>答案</th><th>一句话解析</th></tr>
-    <tr><td class="num">1</td><td>缓解管理层—股东代理冲突</td><td><b>B</b></td><td>公司治理：董事会监督 + 绩效薪酬对齐激励；「取消董事会」「让债权人控制公司」均南辕北辙。</td></tr>
-    <tr><td class="num">2</td><td>CAPM 假设</td><td><b>C</b></td><td>同质预期（homogeneous expectations）是 CML/SML 所有人持有同一 M 的关键；价格接受者、可按 r_f 自由借贷同属假设。</td></tr>
-    <tr><td class="num">3</td><td>债与股的区别</td><td><b>A</b></td><td>债务在破产时优先受偿（paid first）；利息抵税而股利不抵；股东有投票权。</td></tr>
-    <tr><td class="num">4</td><td>高杠杆近困境企业的投资激励</td><td><b>B</b></td><td>股东有动机以债权人利益为代价进行风险转移，即使项目对公司整体不利；债权人预期到后要求更高回报——代理成本最终仍由股东承担。</td></tr>
-    <tr><td class="num">5</td><td>完美市场中分红 vs 回购</td><td><b>B</b></td><td>公司价值与股东财富均不变：除息日股价等额下跌；回购不推高每股价格。</td></tr>
+    <tr><td class="num">1</td><td>缓解管理层—股东代理冲突（mitigating manager–shareholder agency conflicts）</td><td><b>B</b></td><td>公司治理：董事会监督 + 绩效薪酬对齐激励；「取消董事会」「让债权人控制公司」均南辕北辙。</td></tr>
+    <tr><td class="num">2</td><td>CAPM 假设（assumptions）</td><td><b>C</b></td><td>同质预期（homogeneous expectations）是 CML/SML 所有人持有同一 M 的关键；价格接受者、可按 r_f 自由借贷同属假设。</td></tr>
+    <tr><td class="num">3</td><td>债与股的区别（debt vs. equity）</td><td><b>A</b></td><td>债务在破产时优先受偿（paid first）；利息抵税而股利不抵；股东有投票权。</td></tr>
+    <tr><td class="num">4</td><td>高杠杆近困境企业的投资激励（investment incentives near distress）</td><td><b>B</b></td><td>股东有动机以债权人利益为代价进行风险转移，即使项目对公司整体不利；债权人预期到后要求更高回报——代理成本最终仍由股东承担。</td></tr>
+    <tr><td class="num">5</td><td>完美市场中分红 vs 回购（dividends vs. repurchase）</td><td><b>B</b></td><td>公司价值与股东财富均不变：除息日（ex-dividend day）股价等额下跌；回购不推高每股价格。</td></tr>
   </table>
 </div>
 <p class="src">来源：2025 期中官方答案（选项字母按原卷）。</p>
 
-<h3 class="sub">Section 2 · 大题</h3>
+<h3 class="sub">Section 2 · 大题 Long Questions</h3>
 
 <div class="ex">
-  <div class="ex-head"><span class="ex-no">2025 · Q1</span><span class="ex-title">CML 杠杆组合与错误定价股票</span><span class="ex-tag">15 分</span></div>
+  <div class="ex-head"><span class="ex-no">2025 · Q1</span><span class="ex-title">CML 杠杆组合 Leveraged Portfolio 与错误定价股票 Mispriced Stock</span><span class="ex-tag">15 分</span></div>
   <div class="ex-body">
     <p class="q-en">CAPM: \(r_f=5\%\), \(E(r_M)=11\%\), \(\sigma_M=20\%\). (1) Lisa has $100K and wants \(E(r)=14\%\) on the CML — find her position, σ, and β. (2) Stock S has β=1.5, σ=40%, and offers \(E(r)=16\%\). Mispriced? (3) After S's price adjusts to offer 14%, S and Lisa's portfolio both have β=1.5 and E(r)=14%, yet σ differs (40% vs 30%). Why is the extra risk not rewarded?</p>
     <details class="ans"><summary>查看解答 / Answer</summary>
@@ -378,7 +378,7 @@
 </div>
 
 <div class="ex">
-  <div class="ex-head"><span class="ex-no">2025 · Q2</span><span class="ex-title">MM I 不变性 + 含公司税的杠杆估值</span><span class="ex-tag">18 分</span></div>
+  <div class="ex-head"><span class="ex-no">2025 · Q2</span><span class="ex-title">MM I 不变性 Invariance + 含公司税的杠杆估值 Valuation with Corporate Taxes</span><span class="ex-tag">18 分</span></div>
   <div class="ex-body">
     <p class="q-en">Perfect markets, \(r_f=5\%\), \(r_A=15\%\). Next year's CF is 1400 or 900, equally likely (E = 1150). (1) All-equity value and expected equity return. (2) Borrow $500M at 5%, due next year. (3) Borrow $750M instead. (4) Now τ=40%, perpetual FCF $150M/yr, $500M permanent debt at 5%: find V_U, PV(ITS), V_L.</p>
     <details class="ans"><summary>查看解答 / Answer</summary>
@@ -397,7 +397,7 @@
 </div>
 
 <div class="ex">
-  <div class="ex-head"><span class="ex-no">2025 · Q3</span><span class="ex-title">HPR 计算 + 柠檬问题与融资方式</span><span class="ex-tag">25 分</span></div>
+  <div class="ex-head"><span class="ex-no">2025 · Q3</span><span class="ex-title">HPR 计算 + 柠檬问题 Lemons Problem 与融资方式 Financing Choice</span><span class="ex-tag">25 分</span></div>
   <div class="ex-body">
     <p class="q-en">Firm A (mature, high-end liquor) and B (low-end): true values $720M and $360M, 10M shares each. Expansion: invest $61M, PV(inflows)=$70M (NPV=$9M), financed by new equity. A's dividend data (2023→2025): EPS 8.32/8.65/9.00; price 66.57/69.23/72.00; DPS 4.62/4.81/5.00. (1) HPR of 100 shares of A bought end-2023 (after dividend), 2024 dividends reinvested at $69.23, 2025 dividends kept as cash. (2) With asymmetric info: (i) post-issue value if market prices the average firm; (ii) gains/losses to old shareholders if A issues vs B issues; (iii) who issues? (3) Under symmetric info, find the new-investor fractions and show both issue. (4) If A uses risk-free debt instead, what happens?</p>
     <details class="ans"><summary>查看解答 / Answer</summary>
@@ -419,7 +419,7 @@
 </div>
 
 <div class="ex">
-  <div class="ex-head"><span class="ex-no">2025 · Q4</span><span class="ex-title">Bluefield： payout 政策无关性</span><span class="ex-tag">15 分</span></div>
+  <div class="ex-head"><span class="ex-no">2025 · Q4</span><span class="ex-title">Bluefield： payout 政策无关性 Payout Irrelevance</span><span class="ex-tag">15 分</span></div>
   <div class="ex-body">
     <p class="q-en">Bluefield is all-equity: 300M shares, $500M cash, perpetual FCF $200M/yr, r = 8%. An expansion would use all the cash and raise FCF by 8% (to $216M). (1) Expand or pay out? (2) Open-market repurchase: price, shares bought, post-repurchase price. (3) Special dividend: DPS, ex-price, show shareholder wealth is unchanged.</p>
     <details class="ans"><summary>查看解答 / Answer</summary>
@@ -427,7 +427,7 @@
         <ol class="steps">
           <li><b>(1)</b> 扩张价值 \(=\frac{216}{0.08}=\$2700\)M；分配（payout）价值 \(=500+\frac{200}{0.08}=500+2500=\$3000\)M。扩张 NPV \(=\frac{16}{0.08}-500=200-500=-\$300\)M &lt; 0 → <b>选择 payout</b>，公司价值高出 300M。</li>
           <li><b>(2)</b> 当前每股价格 \(P=\frac{3000}{300}=\$10\)。用 500M 回购 \(500/10=50\)M 股，剩 250M 股；公司价值降为 2500M（现金离场），每股 \(=2500/250=\$10\) <b>不变</b>。卖出股东与留守股东每股都值 10 美元。</li>
-          <li><b>(3)</b> 特别股利 \(DPS=500/300=\$1.667\)。除息价 \(=\frac{2500}{300}=\$8.333=10-1.667\)。每股东财富 = 8.333 + 1.667 = <b>$10 不变</b>。完美市场中分红与回购等价（MM 股利无关论）：区别只在税收与信号等市场摩擦。</li>
+          <li><b>(3)</b> 特别股利（<span class="term">special dividend</span>）\(DPS=500/300=\$1.667\)。除息价 \(=\frac{2500}{300}=\$8.333=10-1.667\)。每股东财富 = 8.333 + 1.667 = <b>$10 不变</b>。完美市场中分红与回购等价（MM 股利无关论）：区别只在税收与信号等市场摩擦。</li>
         </ol>
         <p class="ans-zh">答案：(1) payout 价值 3000M &gt; 扩张 2700M，应 payout（扩张 NPV = −300M）；(2) P = 10 美元，回购 50M 股，回购后价格仍为 10 美元；(3) DPS = 1.667 美元，除息价 8.33 美元，股东每股财富恒为 10 美元。</p>
         <div class="pitfall"><b>易错点：</b>扩张决策用「增量 FCF 的现值 vs 现金成本」比较，增量 FCF 只有 16M（不是 216M）；payout 情形公司价值要<b>加回账上现金</b> 500M。回购不改变每股价格，分红除息日等额下跌——两者对股东完全等价。</div>
@@ -439,61 +439,61 @@
 <h2 class="sec">E · 公式速查 Formula Cheat Sheet <span class="en-sub">考前 10 分钟必背</span></h2>
 
 <div class="card">
-  <h3 class="sub">1 · 收益、风险与组合选择</h3>
-  <div class="formula">期望收益：\(E(r)=\sum p_i r_i\)；方差：\(\sigma^2=\sum p_i[r_i-E(r)]^2\)；协方差 \(\mathrm{Cov}(r_i,r_j)=\rho_{ij}\sigma_i\sigma_j\)</div>
-  <div class="formula">两资产组合：\(E(r_P)=w_1E(r_1)+w_2E(r_2)\)；\(\sigma_P^2=w_1^2\sigma_1^2+w_2^2\sigma_2^2+2w_1w_2\rho_{12}\sigma_1\sigma_2\)</div>
-  <div class="formula">Sharpe（CAL 斜率）：\(S=\dfrac{E(r_P)-r_f}{\sigma_P}\)；效用：\(U=E(r)-\tfrac12A\sigma^2\)；最优风险资产配置 \(w^*=\dfrac{E(r_P)-r_f}{A\sigma_P^2}\)</div>
+  <h3 class="sub">1 · 收益、风险与组合选择 Returns, Risk &amp; Portfolio Choice</h3>
+  <div class="formula">期望收益（expected return）：\(E(r)=\sum p_i r_i\)；方差（variance）：\(\sigma^2=\sum p_i[r_i-E(r)]^2\)；协方差（covariance）\(\mathrm{Cov}(r_i,r_j)=\rho_{ij}\sigma_i\sigma_j\)</div>
+  <div class="formula">两资产组合（two-asset portfolio）：\(E(r_P)=w_1E(r_1)+w_2E(r_2)\)；\(\sigma_P^2=w_1^2\sigma_1^2+w_2^2\sigma_2^2+2w_1w_2\rho_{12}\sigma_1\sigma_2\)</div>
+  <div class="formula">Sharpe 比率（Sharpe ratio；CAL = capital allocation line，资本配置线）：\(S=\dfrac{E(r_P)-r_f}{\sigma_P}\)；效用（utility）：\(U=E(r)-\tfrac12A\sigma^2\)；最优风险资产配置比例（optimal risky-asset weight）\(w^*=\dfrac{E(r_P)-r_f}{A\sigma_P^2}\)</div>
 </div>
 
 <div class="card">
   <h3 class="sub">2 · CAPM 与 SML</h3>
   <div class="formula">\(\beta_i=\dfrac{\mathrm{Cov}(r_i,r_M)}{\sigma_M^2}=\rho_{iM}\dfrac{\sigma_i}{\sigma_M}\)；SML：\(E(r_i)=r_f+\beta_i[E(r_M)-r_f]\)</div>
-  <div class="formula">错误定价：\(\alpha_i=E(r_i)^{\text{实际}}-\{r_f+\beta_i[E(r_M)-r_f]\}\)，α&gt;0 低估（买入），α&lt;0 高估（卖空）；CML 只给有效组合：\(E(r_C)=r_f+\dfrac{\sigma_C}{\sigma_M}[E(r_M)-r_f]\)</div>
+  <div class="formula">错误定价（mispricing）：\(\alpha_i=E(r_i)^{\text{实际}}-\{r_f+\beta_i[E(r_M)-r_f]\}\)，α&gt;0 低估（undervalued，买入），α&lt;0 高估（overvalued，卖空）；CML 只给有效组合（efficient portfolio）：\(E(r_C)=r_f+\dfrac{\sigma_C}{\sigma_M}[E(r_M)-r_f]\)</div>
 </div>
 
 <div class="card">
-  <h3 class="sub">3 · 分散化与 N 资产组合</h3>
-  <div class="formula">等权重 N 资产：\(\sigma_P^2=\tfrac1N\overline{\sigma^2}+\left(1-\tfrac1N\right)\overline{\mathrm{Cov}}\xrightarrow{N\to\infty}\overline{\mathrm{Cov}}\) —— 非系统风险可分散，系统风险不可分散</div>
+  <h3 class="sub">3 · 分散化 Diversification 与 N 资产组合 N-Asset Portfolios</h3>
+  <div class="formula">等权重（equal-weighted）N 资产：\(\sigma_P^2=\tfrac1N\overline{\sigma^2}+\left(1-\tfrac1N\right)\overline{\mathrm{Cov}}\xrightarrow{N\to\infty}\overline{\mathrm{Cov}}\) —— 非系统风险（unsystematic risk）可分散，系统风险（systematic risk）不可分散</div>
 </div>
 
 <div class="card">
-  <h3 class="sub">4 · APT 与 Fama-French 三因子</h3>
-  <div class="formula">APT：\(E(r_i)=r_f+\beta_{i1}\lambda_1+\cdots+\beta_{ik}\lambda_k\)（多因子，无风险套利定价）；FF3：\(r_i-r_f=\alpha_i+\beta_i(r_M-r_f)+s_i\,SMB+h_i\,HML+\varepsilon_i\)</div>
+  <h3 class="sub">4 · APT 与 Fama-French 三因子 Three-Factor Model</h3>
+  <div class="formula">APT（arbitrage pricing theory，套利定价理论）：\(E(r_i)=r_f+\beta_{i1}\lambda_1+\cdots+\beta_{ik}\lambda_k\)（多因子 multifactor，无风险套利定价 risk-free arbitrage pricing）；FF3：\(r_i-r_f=\alpha_i+\beta_i(r_M-r_f)+s_i\,SMB+h_i\,HML+\varepsilon_i\)</div>
 </div>
 
 <div class="card">
   <h3 class="sub">5 · Modigliani-Miller</h3>
-  <div class="formula">MM I（无税完美市场）：\(V_L=V_U\)，资本结构无关；含公司税：\(V_L=V_U+\tau_c D\)</div>
-  <div class="formula">MM II：\(r_E=r_U+\dfrac{D}{E}(r_U-r_D)\)；β 版：\(\beta_L=\beta_U+\dfrac{D}{E}(\beta_U-\beta_D)\)（\(\beta_D=0\) 时 \(\beta_L=\beta_U(1+D/E)\)）；且 \(r_U=\dfrac{E}{V}r_E+\dfrac{D}{V}r_D\)（税前 WACC 与杠杆无关）</div>
+  <div class="formula">MM I（无税完美市场）：\(V_L=V_U\)，资本结构无关（capital structure irrelevance）；含公司税：\(V_L=V_U+\tau_c D\)</div>
+  <div class="formula">MM II：\(r_E=r_U+\dfrac{D}{E}(r_U-r_D)\)；β 版（beta form）：\(\beta_L=\beta_U+\dfrac{D}{E}(\beta_U-\beta_D)\)（\(\beta_D=0\) 时 \(\beta_L=\beta_U(1+D/E)\)）；且 \(r_U=\dfrac{E}{V}r_E+\dfrac{D}{V}r_D\)（税前 WACC 与杠杆无关）</div>
 </div>
 
 <div class="card">
-  <h3 class="sub">6 · 税盾与权衡模型</h3>
-  <div class="formula">利息税盾：\(ITS=\tau_c\,r_D\,D\)；永久固定债务：\(PV(ITS)=\dfrac{\tau_c r_D D}{r_D}=\tau_c D\)；增长情形：\(PV(ITS)=\dfrac{\tau_c r_D D}{r-g}\)（与主现金流同增长率）</div>
-  <div class="formula">权衡模型：\(V_L=V_U+PV(ITS)-PV(\text{财务困境})-PV(\text{代理成本})+PV(\text{代理收益})\)；最优 D：边际税盾收益 = 边际困境成本</div>
+  <h3 class="sub">6 · 税盾与权衡模型 Tax Shields &amp; Trade-off Model</h3>
+  <div class="formula">利息税盾（interest tax shield）：\(ITS=\tau_c\,r_D\,D\)；永久固定债务（permanent fixed debt）：\(PV(ITS)=\dfrac{\tau_c r_D D}{r_D}=\tau_c D\)；增长情形（growing perpetuity）：\(PV(ITS)=\dfrac{\tau_c r_D D}{r-g}\)（与主现金流同增长率）</div>
+  <div class="formula">权衡模型（trade-off model）：\(V_L=V_U+PV(ITS)-PV(\text{财务困境})-PV(\text{代理成本})+PV(\text{代理收益})\)；最优 D（optimal debt）：边际税盾收益 = 边际困境成本（marginal distress cost）</div>
 </div>
 
 <div class="card">
-  <h3 class="sub">7 · 估值三方法与债务能力</h3>
-  <div class="formula">WACC：\(r_{\text{wacc}}=\dfrac{E}{V}r_E+\dfrac{D}{V}r_D(1-\tau_c)\)；APV：\(V=V_U+PV(ITS)\)；FTE：\(E=\dfrac{\text{LCF}}{r_E}\)，\(LCF=UCF-(1-\tau_c)r_D D\)</div>
-  <div class="formula">三法一致条件：同一口径现金流配同一折现率（WACC 用 UCF/APV 折无杠杆现金流；FTE 用 LCF 折 r_E）；债务能力（debt capacity）须按目标 D/V 随项目价值滚动确定</div>
+  <h3 class="sub">7 · 估值三方法与债务能力 Three Valuation Methods &amp; Debt Capacity</h3>
+  <div class="formula">WACC 法（weighted average cost of capital）：\(r_{\text{wacc}}=\dfrac{E}{V}r_E+\dfrac{D}{V}r_D(1-\tau_c)\)；APV 法（adjusted present value）：\(V=V_U+PV(ITS)\)；FTE 法（flow to equity）：\(E=\dfrac{\text{LCF}}{r_E}\)（LCF = levered cash flow，UCF = unlevered cash flow），\(LCF=UCF-(1-\tau_c)r_D D\)</div>
+  <div class="formula">三法一致条件（consistency condition）：同一口径现金流配同一折现率（WACC 用 UCF/APV 折无杠杆现金流；FTE 用 LCF 折 r_E）；债务能力（debt capacity）须按目标 D/V（target leverage）随项目价值滚动确定</div>
 </div>
 
 <div class="card">
   <h3 class="sub">8 · Payout 政策</h3>
-  <div class="formula">除息日：\(P_{\text{ex}}=P_{\text{cum}}-DPS\)（完美市场）；回购：股数减少、每股价格不变；Lintner 模型：\(Div_t=Div_{t-1}+s\cdot(p\cdot EPS_t-Div_{t-1})\)，s≈1/3，目标支付率 p</div>
-  <div class="formula">税差/客户效应：\(P_0=\dfrac{Div_1(1-\tau_d)+P_1(1-\tau_g)}{1+r}\) 决定投资者对股利与回购的偏好</div>
+  <div class="formula">除息日（ex-dividend date）：\(P_{\text{ex}}=P_{\text{cum}}-DPS\)（完美市场）；回购（repurchase）：股数减少、每股价格不变；Lintner 模型（Lintner model）：\(Div_t=Div_{t-1}+s\cdot(p\cdot EPS_t-Div_{t-1})\)，s≈1/3，目标支付率（target payout ratio）p</div>
+  <div class="formula">税差/客户效应（tax differential / clientele effect）：\(P_0=\dfrac{Div_1(1-\tau_d)+P_1(1-\tau_g)}{1+r}\) 决定投资者对股利与回购的偏好</div>
 </div>
 
 <div class="card">
-  <h3 class="sub">9 · M&amp;A 要点</h3>
-  <div class="formula">换股比率上限（不稀释收购方）：\(\dfrac{x}{N_T}\le\dfrac{P_T}{P_A}\cdot\dfrac{T+S}{T}\)（x = 新发股数，N_T 目标股数，S = 协同效应现值）；NPV = 协同 S − 溢价</div>
-  <div class="formula">立足点（toehold）利润：早先低价买入的股份在收购完成时按合并价重估；LBO：高杠杆收购 + 未来现金流还债，增值来自税盾、效率与低价购入</div>
+  <h3 class="sub">9 · M&amp;A 要点 M&amp;A Key Points</h3>
+  <div class="formula">换股比率（exchange ratio）上限（不稀释收购方，non-dilutive to the acquirer）：\(x\le\dfrac{P_T}{P_A}\cdot\dfrac{T+S}{T}\)（x = 换股比率 exchange ratio，即每 1 股目标股换 x 股收购方股；P_T、P_A 为双方股价，T = 目标独立价值 target stand-alone value，S = 协同效应现值 PV of synergy）；NPV = 协同（synergy）S − 溢价（premium）</div>
+  <div class="formula">立足点（toehold）利润：早先低价买入的股份在收购完成时按合并价重估；LBO（leveraged buyout，杠杆收购）：高杠杆收购 + 未来现金流还债，增值来自税盾、效率与低价购入</div>
 </div>
 
 <div class="card">
-  <h3 class="sub">10 · 公司治理</h3>
-  <div class="formula">内部治理 IC（board 监督、薪酬激励、大股东）+ 外部治理 PC（ takeover 市场、债权人、产品市场）共同约束管理层；代理成本 = 监督成本 + 约束成本 + 剩余损失（Jensen &amp; Meckling）</div>
+  <h3 class="sub">10 · 公司治理 Corporate Governance</h3>
+  <div class="formula">内部治理（internal governance）IC（board 监督、薪酬激励、大股东）+ 外部治理（external governance）PC（ takeover 市场、债权人、产品市场）共同约束管理层；代理成本（agency costs）= 监督成本（monitoring costs）+ 约束成本（bonding costs）+ 剩余损失（residual loss）（Jensen &amp; Meckling）</div>
 </div>
 
 <div class="box warn">
